@@ -1,0 +1,5331 @@
+{
+ "version_modelo": "v8",
+ "fuente": "Parque_Maestro.blend",
+ "nota": "Unity enlaza la lógica por 'nombre' e 'interact_id'. Mantener nombres estables entre exportaciones.",
+ "secciones": [
+  "AD_Campus",
+  "E_Salas",
+  "F_ProcesosCreativos",
+  "G_Feria",
+  "H_Innovacion",
+  "I_Pitch",
+  "J_Cafeteria",
+  "P_Perimetro",
+  "V_Vegetacion",
+  "Nav_Conexiones"
+ ],
+ "interact_id_duplicados": [],
+ "objetos_interactivos": [
+  {
+   "nombre": "F_Procesos-Bienvenida-Estacion",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BIENVENIDA",
+   "tipo_interaccion": "info",
+   "pos_blender": [
+    0.0,
+    -1.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F01_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F01_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -134.0,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F02_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F02_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -135.25,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F03_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F03_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -136.5,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F04_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F04_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -137.75,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F05_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F05_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -139.0,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F06_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F06_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -140.25,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_01",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_02",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_03",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_04",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_05",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_06",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_07",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_08",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_09",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_10",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_11",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_12",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    -2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_13",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_14",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    3.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_15",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_16",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_17",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    6.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_18",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    6.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_19",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    7.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_20",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    8.5,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_21",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    9.3,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_22",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    10.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_23",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    10.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Butaca_F07_24",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_BUTACA_F07_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -141.5,
+    11.7,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -112.5,
+    -9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -111.374,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -112.5,
+    -7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -113.626,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -113.626,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -112.5,
+    -10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I1-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I1_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -111.374,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -119.0,
+    -9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -117.874,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -119.0,
+    -7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -120.126,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -120.126,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -119.0,
+    -10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I2-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I2_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -117.874,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -125.5,
+    -9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -124.374,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -125.5,
+    -7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -126.626,
+    -8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -126.626,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -125.5,
+    -10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_I3-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_I3_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -124.374,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -112.5,
+    9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -111.374,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -112.5,
+    10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -113.626,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -113.626,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -112.5,
+    7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D1-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D1_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -111.374,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -119.0,
+    9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -117.874,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -119.0,
+    10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -120.126,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -120.126,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -119.0,
+    7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D2-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D2_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -117.874,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3",
+   "tipo_interaccion": "mesa_trabajo",
+   "pos_blender": [
+    -125.5,
+    9.1,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_1",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -124.374,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_2",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -125.5,
+    10.4,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_3",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -126.626,
+    9.75,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_4",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -126.626,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_5",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_5",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -125.5,
+    7.8,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Taller-Mesa_D3-Silla_6",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "interact_id": "F_TALLER_MESA_D3_SILLA_6",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -124.374,
+    8.45,
+    0.0
+   ]
+  },
+  {
+   "nombre": "F_Procesos-Bienvenida-Robot_NPC_IA",
+   "seccion": "F_ProcesosCreativos",
+   "tipo_objeto": "MESH",
+   "v15_bot": 1,
+   "interact_id": "F_NPC_IA_IDEAS",
+   "tipo_interaccion": "npc_chat_ia",
+   "descripcion": "Clic: abre ventana de chat con IA para dejar ideas sobre los proyectos actuales",
+   "pos_blender": [
+    -107.6,
+    -4.9,
+    0.0
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Recepcion-Mostrador",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_RECEPCION",
+   "tipo_interaccion": "info",
+   "pos_blender": [
+    4.6,
+    -23.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Recepcion-NPC_Anchor",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "EMPTY",
+   "interact_id": "J_CAFE_NPC_RECEPCION_ANCLA",
+   "tipo_interaccion": "ancla_npc",
+   "mira_hacia": "entrada / pasillo central (-X local)",
+   "dialogo": "Bienvenida a la cafetería: horarios, menú y ubicación de la barra",
+   "pos_blender": [
+    -3.3,
+    -15.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-Zocalo_y_Gradas",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_GRADAS",
+   "nota": "reemplaza la rampa frontal del antiguo D",
+   "pos_blender": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R01",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -14.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R01-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_01_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -14.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R01-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_01_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -15.68,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R01-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_01_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -14.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R01-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_01_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -13.92,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R02",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -18.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R02-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_02_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -18.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R02-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_02_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -18.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R02-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_02_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -17.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R02-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_02_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -17.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R03",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -21.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R03-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_03_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -21.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R03-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_03_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -22.48,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R03-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_03_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -21.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R03-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_03_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -20.72,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R04",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -25.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R04-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_04_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -25.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R04-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_04_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -25.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R04-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_04_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -24.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R04-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_04_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -24.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R05",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -28.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R05-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_05_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -28.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R05-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_05_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -29.28,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R05-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_05_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -28.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R05-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_05_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -27.52,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R06",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -14.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R06-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_06_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -15.422,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R06-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_06_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -15.422,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R06-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_06_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -14.178,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R06-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_06_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -14.178,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R07",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -18.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R07-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_07_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.32,
+    -18.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R07-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_07_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -19.08,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R07-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_07_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    15.08,
+    -18.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R07-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_07_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -17.32,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R08",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -21.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R08-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_08_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -22.222,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R08-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_08_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -22.222,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R08-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_08_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -20.978,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R08-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_08_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -20.978,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R09",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -25.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R09-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_09_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.32,
+    -25.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R09-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_09_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -25.88,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R09-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_09_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    15.08,
+    -25.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R09-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_09_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -24.12,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R10",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -28.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R10-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_10_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -29.022,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R10-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_10_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -29.022,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R10-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_10_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -27.778,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R10-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_10_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -27.778,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R11",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R11-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_11_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.28,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R11-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_11_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -20.68,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R11-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_11_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.48,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R11-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_11_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -18.92,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R12",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -23.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R12-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_12_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -23.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R12-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_12_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -23.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R12-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_12_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -22.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R12-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_12_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -22.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R13",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R13-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_13_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.28,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R13-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_13_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -27.48,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R13-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_13_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.48,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R13-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_13_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -25.72,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R14",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -30.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R14-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_14_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -30.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R14-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_14_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -30.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R14-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_14_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -29.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R14-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_14_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -29.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R15",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R15-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_15_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.88,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R15-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_15_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -20.68,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R15-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_15_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.12,
+    -19.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R15-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_15_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -18.92,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R16",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -23.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R16-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_16_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -23.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R16-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_16_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -23.822,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R16-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_16_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -22.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R16-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_16_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -22.578,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R17",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R17-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_17_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.88,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R17-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_17_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -27.48,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R17-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_17_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.12,
+    -26.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R17-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_17_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -25.72,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R18",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -30.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R18-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_18_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -30.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R18-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_18_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -30.622,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R18-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_18_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -29.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Mesa_R18-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P1_MESA_18_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -29.378,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R01",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R01-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_01_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R01-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_01_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -15.68,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R01-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_01_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R01-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_01_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -13.92,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R02",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R02-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_02_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R02-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_02_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R02-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_02_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R02-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_02_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R03",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R03-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_03_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R03-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_03_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -22.48,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R03-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_03_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R03-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_03_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -20.72,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R04",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R04-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_04_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R04-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_04_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R04-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_04_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.522,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R04-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_04_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.278,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R05",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R05-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_05_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.02,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R05-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_05_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -29.28,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R05-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_05_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    18.78,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R05-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_05_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    17.9,
+    -27.52,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R06",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R06-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_06_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -15.422,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R06-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_06_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -15.422,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R06-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_06_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -14.178,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R06-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_06_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -14.178,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R07",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R07-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_07_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.32,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R07-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_07_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -19.08,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R07-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_07_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    15.08,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R07-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_07_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -17.32,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R08",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R08-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_08_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -22.222,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R08-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_08_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -22.222,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R08-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_08_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -20.978,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R08-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_08_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -20.978,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R09",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R09-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_09_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.32,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R09-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_09_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -25.88,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R09-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_09_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    15.08,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R09-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_09_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -24.12,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R10",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.2,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R10-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_10_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -29.022,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R10-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_10_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -29.022,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R10-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_10_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    14.822,
+    -27.778,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R10-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_10_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    13.578,
+    -27.778,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R11",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_11",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R11-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_11_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.28,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R11-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_11_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -15.68,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R11-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_11_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.48,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R11-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_11_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -13.92,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R12",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_12",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R12-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_12_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R12-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_12_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R12-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_12_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R12-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_12_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R13",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_13",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R13-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_13_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.28,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R13-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_13_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -22.48,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R13-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_13_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.48,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R13-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_13_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -20.72,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R14",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_14",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R14-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_14_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R14-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_14_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R14-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_14_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.222,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R14-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_14_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.022,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R15",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_15",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R15-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_15_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -0.28,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R15-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_15_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -29.28,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R15-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_15_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    1.48,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R15-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_15_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    0.6,
+    -27.52,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R16",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_16",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R16-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_16_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -15.422,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R16-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_16_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -15.422,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R16-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_16_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -14.178,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R16-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_16_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -14.178,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R17",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_17",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R17-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_17_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.88,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R17-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_17_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -19.08,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R17-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_17_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.12,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R17-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_17_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -17.32,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R18",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_18",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R18-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_18_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -22.222,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R18-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_18_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -22.222,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R18-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_18_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -20.978,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R18-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_18_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -20.978,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R19",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_19",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R19-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_19_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.88,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R19-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_19_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -25.88,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R19-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_19_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.12,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R19-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_19_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -24.12,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R20",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_20",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.0,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R20-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_20_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -29.022,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R20-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_20_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -29.022,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R20-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_20_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -2.378,
+    -27.778,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R20-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_20_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -3.622,
+    -27.778,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R21",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_21",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R21-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_21_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.48,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R21-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_21_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -15.68,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R21-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_21_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.72,
+    -14.8,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R21-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_21_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -13.92,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R22",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_22",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -18.2,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R22-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_22_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.222,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R22-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_22_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.978,
+    -18.822,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R22-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_22_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.978,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R22-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_22_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.222,
+    -17.578,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R23",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_23",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R23-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_23_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.48,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R23-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_23_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -22.48,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R23-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_23_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.72,
+    -21.6,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R23-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_23_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -20.72,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R24",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_24",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -25.0,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R24-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_24_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.222,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R24-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_24_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.978,
+    -25.622,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R24-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_24_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.978,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R24-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_24_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.222,
+    -24.378,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R25",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_25",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R25-Silla_1",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_25_SILLA_1",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -7.48,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R25-Silla_2",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_25_SILLA_2",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -29.28,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R25-Silla_3",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_25_SILLA_3",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -5.72,
+    -28.4,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P2-Mesa_R25-Silla_4",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_P2_MESA_25_SILLA_4",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.6,
+    -27.52,
+    5.4
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Mostrador",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR",
+   "tipo_interaccion": "comprar",
+   "pos_blender": [
+    4.6,
+    -23.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_01",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_01",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -22.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_02",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_02",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -23.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_03",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_03",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -24.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_04",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_04",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -24.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_05",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_05",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -25.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_06",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_06",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -26.4,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_07",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_07",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -27.2,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_08",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_08",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -28.0,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_09",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_09",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -28.8,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Barra-Taburete_10",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_BAR_TABURETE_10",
+   "tipo_interaccion": "sentarse",
+   "pos_blender": [
+    -6.55,
+    -29.6,
+    0.8
+   ]
+  },
+  {
+   "nombre": "J_Cafeteria-P1-Recepcion-NPC_Recepcionista",
+   "seccion": "J_Cafeteria",
+   "tipo_objeto": "MESH",
+   "interact_id": "J_CAFE_NPC_RECEPCION",
+   "tipo_interaccion": "npc_dialogo",
+   "texto_boton": "Bienvenido a la cafetería",
+   "radio_interaccion_m": 3.0,
+   "nota": "modelo provisional estático; en Unity puede reemplazarse por un humanoide riggeado (Mixamo/Ready Player Me) sobre el mismo ancla",
+   "pos_blender": [
+    -3.3,
+    -15.6,
+    0.8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+CONOCIMIENTO DEL MENTOR DE PITCH (sube este archivo con +Knowledge)
+
+=== LIBRO: ¿Qué es un pitch? ===
+Un pitch es…
+Una presentación corta y convincente de tu idea o emprendimiento ante personas que pueden ayudarte a hacerla realidad: un jurado, inversionistas, profesores o posibles clientes.
+
+Su objetivo no es contarlo todo, sino despertar interés y conseguir una siguiente conversación.
+Poco tiempo, mucho impacto
+Un pitch suele durar entre 1 y 5 minutos. En concursos como los de TECSUP es común tener 3 minutos.
+
+Por eso cada frase cuenta: elimina lo que no ayude a entender el problema, la solución o por qué tu equipo puede lograrlo.
+El «elevator pitch»
+Imagina que subes en un ascensor con alguien importante y solo tienes 30 segundos.
+
+¿Podrías explicar tu idea en ese tiempo? Practicar esta versión ultracorta te obliga a encontrar el mensaje central de tu proyecto.
+Lo que el jurado busca
+• Un problema real y bien entendido.
+• Una solución clara y diferente.
+• Un mercado o público que la necesite.
+• Un equipo capaz de ejecutarla.
+• Un siguiente paso concreto (prototipo, piloto, inversión).
+Errores comunes
+• Empezar hablando de ti y no del problema.
+• Llenar las diapositivas de texto.
+• Usar demasiados términos técnicos.
+• Pasarse del tiempo.
+• No decir qué necesitas del público.
+• Leer en lugar de hablar.
+Un buen pitch abre puertas
+Con un buen pitch puedes ganar un concurso, conseguir un mentor, financiamiento o tus primeros usuarios.
+
+En las estaciones de esta sala puedes practicar con cronómetro y recibir retroalimentación.
+=== LIBRO: La estructura de un buen pitch ===
+1. El gancho
+Los primeros 15–20 segundos deciden si te escuchan.
+
+Empieza con un dato sorprendente, una pregunta o una historia breve: «¿Sabías que 4 de cada 10 estudiantes…?».
+2. El problema
+Describe a quién le duele y cuánto. Usa datos, ejemplos o testimonios.
+
+Si el jurado no siente que el problema es importante, la mejor solución del mundo no le interesará.
+3. La solución
+Explica qué hace tu propuesta y cómo resuelve el problema, en palabras simples.
+
+Si tienes un prototipo, muéstralo: una imagen o una demo vale más que muchas palabras.
+4. Mercado y modelo
+¿Cuántas personas o empresas tienen ese problema? ¿Cómo vas a generar ingresos o sostener el proyecto?
+
+Menciona a tu competencia y qué te hace diferente.
+5. El equipo
+Los jurados invierten en personas. Presenta brevemente a tu equipo y por qué es el indicado: habilidades técnicas, experiencia, motivación.
+
+Si te falta algún perfil, dilo y cuenta cómo lo cubrirás.
+6. El pedido
+Cierra diciendo exactamente qué necesitas: financiamiento, mentoría, un espacio para hacer un piloto…
+
+Termina con una frase memorable que resuma tu propuesta.
+=== LIBRO: Cómo presentar tu pitch ===
+Tu voz
+Habla claro, a un ritmo tranquilo y con volumen suficiente.
+
+Haz pausas después de las ideas importantes: el silencio también comunica. Varía el tono para no sonar monótono.
+Tu cuerpo
+Párate derecho, mira al jurado y usa las manos para acompañar lo que dices.
+
+Evita darle la espalda al público para leer las diapositivas y no te escondas detrás de la mesa.
+Tus diapositivas
+Una idea por diapositiva, pocas palabras y letra grande. Usa imágenes, gráficos y el color con intención.
+
+Las diapositivas apoyan tu discurso; no lo reemplazan.
+Las preguntas
+Después del pitch suele haber preguntas. Prepárate para las más probables: costos, competencia, próximos pasos.
+
+Si no sabes algo, dilo con honestidad y explica cómo lo averiguarías.
+Ensaya
+Practica en voz alta varias veces, con cronómetro y frente a otras personas.
+
+Grábate y revisa: ¿se entiende? ¿respetas el tiempo? Cada ensayo te dará más seguridad.
+¡Estás listo!
+Recuerda: gancho, problema, solución, mercado, equipo y pedido.
+
+Ahora siéntate en una estación de la Sala de Pitch y practica tu presentación. ¡Mucho éxito!
+
+=== RÚBRICA (8 criterios) ===
+C1 Problema y cliente (Claridad, 15%). Logrado: Nombraste a tu cliente y lo que pierde. Cómo mejorar: Di quién sufre el problema y cuánto le cuesta, con un dato de tu carpeta. Práctica: Revisa la carta de Validación antes de presentar.
+C2 Solución y propuesta de valor (Claridad, 12%). Logrado: Explicaste qué hace tu solución y su beneficio. Cómo mejorar: Explica qué hace la solución en una frase y qué gana el cliente, sin jerga. Práctica: Practica decir tu solución en menos de 20 palabras.
+C3 Estructura y tiempo (Claridad, 8%). Logrado: Ordenaste bien el pitch y terminaste a tiempo. Cómo mejorar: Sigue el orden gancho, problema, solución, mercado, modelo, equipo, pedido, y vigila el reloj. Práctica: Repite el armado de bloques hasta hacerlo sin errores.
+C4 Mercado y modelo de negocio (Coherencia, 12%). Logrado: Tu mercado y tu modelo de negocio son coherentes. Cómo mejorar: Usa la cifra de mercado de tu carpeta y di quién paga y cuánto. Práctica: Calcula tu mercado inicial, no el del país entero.
+C5 Evidencia y validación (Coherencia, 13%). Logrado: Respaldaste lo que afirmaste con datos. Cómo mejorar: Muestra la carta de evidencia que corresponde a cada afirmación; no inventes datos. Práctica: Antes de responder, busca la carta que prueba lo que dices.
+C6 Equipo y pedido (Coherencia, 10%). Logrado: Mostraste por qué tu equipo puede hacerlo y pediste algo concreto. Cómo mejorar: Di qué sabe hacer tu equipo y pide un monto exacto con su uso. Práctica: Escribe tu pedido con monto, uso y plazo.
+C7 Manejo de preguntas (Persuasión, 18%). Logrado: Respondiste las objeciones de frente y con evidencia. Cómo mejorar: Ante cada objeción, responde en una frase y muestra la carta que lo prueba. Práctica: Practica con el jurado exigente y escéptico.
+C8 Gancho y cierre (Persuasión, 12%). Logrado: Abriste con un dato y cerraste con un pedido claro. Cómo mejorar: Abre con un dato o una historia de tu cliente, no con un saludo. Práctica: Escribe 3 ganchos distintos y quédate con el que tenga un número.
+
+Bandas de resultado: 85-100 Listo para presentar; 70-84 Buen avance; 50-69 Necesita trabajo; 0-49 Vuelve a preparar.
+Jurados: Amable 3:30 min y 2 preguntas; Exigente 3:00 min y 3 preguntas; Escéptico 2:30 min, 4 preguntas y repregunta si la respuesta es débil.
+
+=== CASO FICTICIO: AguaTic ===
+Riego inteligente de bajo costo para pequeñas chacras que riegan por horario fijo. Cliente: Agricultores de la campiña de Arequipa
+Evidencias:
+- Mercado: 4 800 pequeñas chacras con riego por gravedad en la campiña (dato ficticio).
+- Validación: 15 de 22 agricultores entrevistados riegan por horario fijo; 11 dicen que el agua no les alcanza en setiembre (ficticio).
+- Costos: Kit sensor + válvula: S/ 380. App y soporte: S/ 15 al mes (ficticio).
+- Piloto: Piloto en 3 parcelas: 28 % menos agua en 6 semanas (ficticio).
+- Equipo: 2 estudiantes de Electrónica, 1 de Mecatrónica y un agrónomo asesor (ficticio).
+- Competencia: El riego tecnificado comercial cuesta desde S/ 2 500 por parcela (ficticio).
+Versión sólida de cada bloque:
+- Gancho: En setiembre, 11 de cada 15 agricultores que entrevistamos se quedan sin agua para regar. AguaTic lo cambia.
+- Problema: 15 de 22 agricultores de la campiña riegan por horario fijo, sin medir la humedad, y desperdician agua que luego les falta.
+- Solución: Un sensor de humedad abre la válvula solo cuando el suelo lo necesita y avisa al celular del agricultor.
+- Mercado: Empezamos con 4 800 chacras con riego por gravedad en la campiña de Arequipa, según nuestra carpeta.
+- Modelo de negocio: Vendemos el kit a S/ 380 y cobramos S/ 15 al mes por la app y el soporte técnico.
+- Equipo: Somos dos estudiantes de Electrónica y uno de Mecatrónica, y un agrónomo valida nuestras pruebas.
+- Pedido: Pedimos S/ 8 000 para instalar 20 kits piloto y medir el ahorro de agua durante una campaña.
+Preguntas típicas del jurado y buena respuesta:
+- (amable) ¿Cómo saben que un agricultor pagaría S/ 380? → En el piloto ahorraron 28 % de agua; con eso recuperan el kit en una campaña.
+- (amable) Ya existen sistemas de riego tecnificado. ¿Por qué ustedes? → Los comerciales cuestan desde S/ 2 500; nuestro kit cuesta S/ 380.
+- (exigente) ¿Están seguros de que el problema es real? → 15 de 22 agricultores entrevistados riegan por horario fijo.
+- (exigente) ¿Quién en su equipo sabe de agricultura? → Un agrónomo asesor valida nuestras pruebas en campo.
+- (esceptico) ¿Cuánto cuesta realmente producir un kit? → El kit cuesta S/ 380 y la app S/ 15 al mes, según nuestra hoja de costos.
+- (esceptico) ¿Y si el piloto falla en la próxima campaña? → Ajustamos el sensor: el piloto ya nos dio datos de 3 parcelas.
+
+=== CASO FICTICIO: TurnoSeguro ===
+Detección de fatiga para operadores de maquinaria pesada en turnos largos. Cliente: Contratistas mineros del sur del Perú
+Evidencias:
+- Mercado: 180 contratistas mineros en el sur con flotas de más de 10 equipos (ficticio).
+- Validación: 6 de 8 jefes de seguridad entrevistados registraron incidentes por fatiga el último año (ficticio).
+- Costos: Pulsera + cámara de cabina: S/ 950 por equipo. Licencia: S/ 60 al mes (ficticio).
+- Prueba: En simulador alertó a tiempo en 9 de 10 microsueños (ficticio).
+- Equipo: Estudiantes de Gestión y Mantenimiento de Maquinaria Pesada + 1 de Software (ficticio).
+- Competencia: Sistemas importados de detección de fatiga: desde S/ 6 000 por equipo (ficticio).
+Versión sólida de cada bloque:
+- Gancho: 6 de cada 8 jefes de seguridad que entrevistamos tuvieron un incidente por fatiga el último año.
+- Problema: 6 de 8 contratistas registraron incidentes por fatiga; cada parada de un equipo cuesta horas de producción.
+- Solución: Una pulsera y una cámara en cabina detectan microsueños y alertan al operador y al supervisor.
+- Mercado: Empezamos con 180 contratistas mineros del sur que tienen flotas de más de 10 equipos.
+- Modelo de negocio: Cobramos S/ 950 por equipo instalado y una licencia de S/ 60 al mes por el monitoreo.
+- Equipo: Somos del programa de Maquinaria Pesada y un compañero de Software desarrolla la plataforma.
+- Pedido: Pedimos S/ 12 000 para equipar 10 camiones de un contratista y medir incidentes por 3 meses.
+Preguntas típicas del jurado y buena respuesta:
+- (amable) ¿Por qué un contratista invertiría en esto? → 6 de 8 tuvieron incidentes por fatiga; una sola parada cuesta más que el sistema.
+- (amable) ¿En qué se diferencian de los sistemas importados? → Los importados cuestan desde S/ 6 000; el nuestro S/ 950 por equipo.
+- (exigente) ¿Funciona de verdad la detección? → En el simulador alertó a tiempo en 9 de 10 microsueños.
+- (exigente) ¿Los operadores aceptarán ser monitoreados? → Solo alertamos fatiga, no grabamos video; los jefes de seguridad ya lo piden.
+- (esceptico) ¿Cuánto cuesta instalarlo en un camión? → S/ 950 por equipo más S/ 60 al mes de licencia.
+- (esceptico) ¿Quién del equipo conoce la operación minera? → Somos de Maquinaria Pesada: conocemos la cabina y los turnos.
+
+=== CASO FICTICIO: RedPyme ===
+Monitoreo simple de WiFi para pequeños negocios sin técnico propio. Cliente: Mypes de servicios en Arequipa
+Evidencias:
+- Mercado: 3 200 mypes de servicios en Arequipa con WiFi propio (dato ficticio).
+- Validación: 12 de 20 negocios entrevistados tuvieron cortes la última semana (ficticio).
+- Costos: Equipo: S/ 120 por local. Suscripción: S/ 25 al mes (ficticio).
+- Piloto: Piloto en 5 locales: cortes resueltos en menos de 10 minutos (ficticio).
+- Equipo: 3 estudiantes de Redes y Comunicaciones de Datos (ficticio).
+- Competencia: Un técnico a domicilio cobra S/ 80 por visita (ficticio).
+Versión sólida de cada bloque:
+- Gancho: 12 de los 20 negocios que visitamos se quedaron sin WiFi la semana pasada y no pudieron cobrar con QR.
+- Problema: 12 de 20 negocios que entrevistamos se quedaron sin WiFi la semana pasada y perdieron ventas por pagos con QR.
+- Solución: Un equipo pequeño vigila el WiFi, avisa al dueño cuando falla y lo reinicia o guía la solución.
+- Mercado: Empezamos con 3 200 mypes de servicios en Arequipa que tienen WiFi propio.
+- Modelo de negocio: Cobramos S/ 120 por el equipo y una suscripción de S/ 25 al mes con soporte remoto.
+- Equipo: Somos tres estudiantes de Redes y Comunicaciones; ya configuramos redes en 5 locales.
+- Pedido: Pedimos S/ 6 000 para instalar 50 equipos piloto y medir cortes durante 3 meses.
+Preguntas típicas del jurado y buena respuesta:
+- (amable) ¿Cómo saben que una mype pagaría por esto? → 12 de 20 negocios tuvieron cortes la última semana; aquí está la validación.
+- (amable) ¿Por qué no llamar a un técnico cuando falla? → Un técnico cobra S/ 80 por visita; nuestra suscripción cuesta S/ 25 al mes.
+- (exigente) ¿Ya lo probaron con negocios reales? → Sí, en 5 locales: resolvimos los cortes en menos de 10 minutos.
+- (exigente) ¿Por qué ustedes pueden hacerlo? → Estudiamos Redes y ya configuramos redes en 5 locales.
+- (esceptico) ¿Cuánto les cuesta cada cliente? → El equipo cuesta S/ 120 por local y la suscripción S/ 25 al mes.
+- (esceptico) ¿Cuántos clientes podrían tener? → 3 200 mypes de servicios en Arequipa con WiFi propio.

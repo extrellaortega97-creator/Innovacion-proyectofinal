@@ -1,0 +1,11 @@
+AUTOMATIZACIÓN FRAMEVR – Sala de Pitch (Grupo 2)
+1) En Frame: menú lateral > Perfil > copia tu API key. Pégala sola en un archivo nuevo "clave_api.txt" en esta carpeta.
+   (No la compartas en el chat ni la subas a ningún lado.)
+2) Clic derecho en paso1_inventario.ps1 > "Ejecutar con PowerShell"  (solo lee, no cambia nada).
+3) Avisa a Claude. Después vendrá el paso 2 (textos de prueba para calibrar posiciones).
+Si Windows bloquea el script: abre PowerShell en esta carpeta y ejecuta
+   powershell -ExecutionPolicy Bypass -File .\paso1_inventario.ps1
+
+PROTECCIONES: estos scripts NUNCA reemplazan la escena, no cambian ajustes ni miembros,
+solo crean objetos AUTO_... dentro de la Sala de Pitch y solo modifican/borran los que ellos mismos crearon
+(lista en salida\registro_auto.json).

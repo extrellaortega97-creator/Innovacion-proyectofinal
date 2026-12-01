@@ -1,0 +1,46 @@
+# ---- Unity (se regeneran solos) ----
+ParqueVR_Unity/[Ll]ibrary/
+ParqueVR_Unity/[Tt]emp/
+ParqueVR_Unity/[Oo]bj/
+ParqueVR_Unity/[Ll]ogs/
+ParqueVR_Unity/[Uu]ser[Ss]ettings/
+ParqueVR_Unity/[Bb]uilds/
+ParqueVR_Unity/*.csproj
+ParqueVR_Unity/*.sln
+ParqueVR_Unity/*.slnx
+ParqueVR_Unity/Automation/capturas/
+ParqueVR_Unity/Automation/*.txt
+ParqueVR_Unity/Automation/*.flag
+ParqueVR_Unity/Automation/*.jpg
+# zips de personajes descargados (> 50 MB; se descargan de Quaternius)
+ParqueVR_Unity/Assets/Parque/Avatar/Skins/*.zip
+ParqueVR_Unity/Assets/Parque/Avatar/Skins/*.zip.meta
+
+# ---- Builds (se publican en itch.io) ----
+Builds/
+
+# ---- Blender: autoguardados y respaldos locales ----
+*.blend1
+*.blend2
+*respaldo*
+
+# ---- Paquetes de terceros descargados (muy pesados) ----
+Recursos_Personajes/
+_renders/
+
+# ---- Exportaciones FrameVR antiguas (se sube solo la última) ----
+Parque_Tecnologico_FrameVR11*.glb
+Parque_Tecnologico_FrameVR2*.glb
+FrameVR_SalaPitch/*.glb
+FrameVR_SalaPitch/rev_*.png
+FrameVR_SalaPitch/prueba_*.png
+
+# ---- Claves y datos privados (NUNCA subir) ----
+FrameVR_Automatizacion/clave_api.txt
+FrameVR_Automatizacion/salida/
+*.env
+
+# ---- Sistema ----
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,9 @@
+ASSETS FRAMEVR · SALA DE PITCH (Grupo 2 IDEATEC)
+Guía paso a paso: https://claude.ai/artifact/WtdomQHpkKqB3JqnBFF669
+
+01_Libros           3 PDF de los libros (se abren con clic: Web Link + Embed, o asset PDF)
+02_Paneles          Imágenes para paredes, botón de estación y portadas de libros
+03_Video            Video para la pantalla grande (2:09, sin audio)
+04_Web_Interactivo  Simulador de pitch (index.html) -> publicar en GitHub Pages
+05_Agente_IA        Instrucciones y conocimiento del "Mentor de Pitch"
+06_Blender          Script que crea los asientos _fcta (para quien exporta el modelo)
