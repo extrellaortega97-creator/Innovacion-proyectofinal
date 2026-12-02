@@ -329,3 +329,15 @@ Respaldo: `Parque_Maestro_respaldo_antes_v25.blend`. Sin build WebGL.
 - Optimización: corteza de árboles re-hecha (soldada + Decimate collapse, sin cortes), hojas −40/50 %, raleo de árboles (8 m) y arbustos (5 m) archivado en Archive_v27_Vegetacion_raleo, 125 mallas decorativas con Decimate collapse (0,25–0,45), disolución planar 1° en todo, pasto −60 %, texturas ≤1024, 46 materiales duplicados fusionados.
 - Triángulos visibles: 1 129 535 → ~444 000. GLB FrameVR 29,9 MB (sin Draco, secciones unidas por sección + árboles instanciados); variante Draco 9,2 MB en FrameVR_SalaPitch/.
 - v27a: el escenario del aula de exhibición vuelve (atril encima) con 2 gradas al frente (3 contrahuellas de 0,128 m, 1,6 m de ancho) → se puede subir; navmesh regenerado (12 513 tris, cubre escenario y gradas). Los 24 asientos _fcta se archivaron (las sillas se pondrán en FrameVR). GLB FrameVR 29,9 MB.
+
+## v28 — Simulador de Pitch v2 (estilo juego) — 2026-12-02
+- `FRAMEVR/.../simulador-pitch/index.html` reescrito (respaldo: `index_v1_respaldo.html`, excluido de git).
+- 6 casos con dificultad propia 🔥 (Fácil: AguaTic, EcoMenú · Media: RedPyme, TallerConecta · Difícil: SolarAula, TurnoSeguro). Datos en `pitch_casos_v2.json`.
+- Jurado = dificultad extra (Amable/Exigente/Escéptico): tiempo, nº de preguntas, repregunta, multiplicador de puntos.
+- Respuestas "trampa" (suenan bien pero fallan) en cada bloque y objeción, con nota explicativa.
+- Pistas clasificadas: 💡 Consejo, 📁 Evidencia, ✂️ 50/50 (comodines según dificultad del caso).
+- UI tipo Kahoot: 4 colores con formas ▲◆●■, texto centrado, animaciones, sonidos, racha 🔥, XP, confeti, ilustración en portada.
+- Menú ☰ persistente: volver al inicio, carpeta de evidencias, tema claro/oscuro, A−/A+, sonido. Fuentes Fredoka + Nunito.
+- Resultados: anillo animado, estrellas, 8 criterios agrupados por dimensión con nivel, fortalezas/mejoras y repaso respuesta vs. mejor.
+- Se mantiene el reinicio al ocultar/volver la ventana y tras 2 min sin uso.
+- v28a: pantalla "¿Cómo se juega?" (4 pasos) tras elegir jurado, también en portada y menú ☰. El reloj solo corre desde "Empezar el pitch"; se pausa al abrir la ayuda o la carpeta. Pistas rotuladas "gratis" / "usa 1 🃏".
